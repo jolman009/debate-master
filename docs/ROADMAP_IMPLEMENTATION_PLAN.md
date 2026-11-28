@@ -161,6 +161,10 @@ of `PHASE_1_TODO.md`.
   - **Existing protection:** a 503/502/504 on the primary Gemini model falls back once to a second Gemini model. A failed grading keeps the learner's answer and allows up to 3 tries. An operator can grant one audited extra try (021). All live gradings so far succeeded on the first provider attempt.
   - **Stop rule for G1-6:** each week, count `learning_evaluations` by outcome. If more than 5% of attempts that week end `failed` (provider failures, by `usage.failureCategory`), pause new pilot enrolment and add a second provider before resuming. A single outage day above the threshold is reviewed, not automatically a stop.
 
+**G1-4 status log**
+
+- **G1-4.1 prepared (Nov 28, 2026):** the 54-item held-out set is built with `scripts/build-drill-calibration.mts` from the production reassessment exercises (3 families × 3 difficulties × 3 quality bands × 2), with 6 answers written as likely `insufficient` cases. The answers, worksheet and ratings are in restricted project storage, not Git, and are excluded from prompt tuning. Raters are Joel plus one other person. See [DRILL_CALIBRATION.md](phase-1/DRILL_CALIBRATION.md) for the rater guide, procedure and limitations; the main limitation is that the answers are AI-drafted, not real learner writing.
+
 ### G1-4. Calibration (two coaches)
 
 | ID | Item | Effort |

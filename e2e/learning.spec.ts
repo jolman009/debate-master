@@ -45,7 +45,7 @@ for (const family of Object.keys(DRILL_TEMPLATES) as DrillFamily[]) {
       if (url.pathname.endsWith("/responses")) {
         let response = view.responses.find(r => r.session_id === session.session_id && r.kind === body.kind);
         if (!response) {
-          response = { id: `response-${view.responses.length}`, session_id: session.session_id, request_id: body.requestId, kind: body.kind, content: body.content, status: "pending", assessment: null, attempts: 0, lease_until: null } as LearningResponse;
+          response = { id: `response-${view.responses.length}`, session_id: session.session_id, request_id: body.requestId, kind: body.kind, content: body.content, status: "pending", assessment: null, attempts: 0, attempt_limit: 3, lease_until: null } as LearningResponse;
           view.responses.push(response);
         }
         // Exercise recovery for the first family while keeping the saved text.

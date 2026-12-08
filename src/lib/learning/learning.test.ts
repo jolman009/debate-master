@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { parseTargetedAssessment } from "./assessment";
-import { learningEnabled, approvedTemplateVersions } from "./flags";
-import { recommendDrill } from "./recommendation";
+import { learningEnabled, learningGate, approvedTemplateVersions } from "./flags";
+import { diagnoseRouting, recommendDrill } from "./recommendation";
 import { DIFFICULTY_INSTRUCTIONS, DRILL_TEMPLATES } from "./drill-templates";
 import type { DebateFeedbackV2, DebateTurn } from "@/lib/debate/types";
 
@@ -28,6 +28,15 @@ describe("learning release controls", () => {
     vi.stubEnv("LEARNING_ROLLOUT", "pilot"); vi.stubEnv("LEARNING_PILOT_USERS", "one, two ");
     expect(learningEnabled("two")).toBe(true); expect(learningEnabled("tw")).toBe(false);
     vi.stubEnv("LEARNING_ROLLOUT", "yes"); expect(learningEnabled("two")).toBe(false);
+  });
+  it("names which rollout check fails", () => {
+    vi.stubEnv("LEARNING_PILOT_USERS", "one,two");
+    vi.stubEnv("LEARNING_ROLLOUT", ""); expect(learningGate("two")).toBe("rollout_off");
+    vi.stubEnv("LEARNING_ROLLOUT", "off"); expect(learningGate("two")).toBe("rollout_off");
+    vi.stubEnv("LEARNING_ROLLOUT", "pilot "); expect(learningGate("two")).toBe("rollout_unrecognised");
+    vi.stubEnv("LEARNING_ROLLOUT", "pilot"); expect(learningGate("three")).toBe("not_in_pilot");
+    expect(learningGate("two")).toBe("enabled");
+    vi.stubEnv("LEARNING_ROLLOUT", "on"); expect(learningGate("three")).toBe("enabled");
   });
 });
 describe("evidence-based drill routing", () => {
@@ -91,5 +100,51 @@ describe("evidence-based drill routing", () => {
   it("allows rejecting unsupported inference in the warrant task", () => {
     expect(DRILL_TEMPLATES.warrant.instructions).toContain("does not support");
     expect(DRILL_TEMPLATES.counterargument.instructions).toContain("concede a valid point");
+  });
+  describe("routing prerequisites diagnosis (G1-2.1)", () => {
+    const status = (f: DebateFeedbackV2, t = turns, approved = all) =>
+      Object.fromEntries(diagnoseRouting(f, t, approved).families.map(x => [x.family, x.status]));
+    it("reports every family eligible when the transcript supports it", () => {
+      expect(status(feedback())).toEqual({ counterargument: "eligible", warrant: "eligible", repair: "eligible" });
+    });
+    it("flags unapproved templates and unroutable feedback", () => {
+      expect(status(feedback(), turns, [DRILL_TEMPLATES.repair.version]).counterargument).toBe("not_approved");
+      const f = feedback(); delete f.assessment;
+      expect(diagnoseRouting(f, turns, all)).toEqual({ routable: false, families: [] });
+    });
+    it("does not link an opposing quote that comes after the learner turn", () => {
+      const later = [turns[1], turns[0]];
+      expect(status(feedback(), later).counterargument).toBe("no_cited_opposing_excerpt");
+      expect(recommendDrill(feedback(), later, "beginner", [DRILL_TEMPLATES.counterargument.version], "m")).toBeNull();
+    });
+    it("does not pair a claim with itself or with an opposing quote as warrant evidence", () => {
+      const same = feedback(); same.rubric.evidenceUsage.evidence = [{ turnId: "learner", excerpt: "My claim." }] as never;
+      same.rubric.argumentStrength.evidence = [{ turnId: "learner", excerpt: "My claim." }] as never;
+      expect(status(same).warrant).toBe("no_distinct_evidence_excerpt");
+      const ai = feedback(); ai.rubric.evidenceUsage.evidence = [{ turnId: "opponent", excerpt: "But students need a quiet place." }] as never;
+      expect(status(ai).warrant).toBe("no_distinct_evidence_excerpt");
+    });
+    it("reports a missing learner quote instead of inventing one", () => {
+      const f = feedback(); f.rubric.argumentStrength.evidence = [{ turnId: "learner", excerpt: "Not said" }] as never;
+      expect(status(f).warrant).toBe("no_learner_excerpt");
+    });
+    it("pairs a later cited rebuttal even when the cited opening comes first", () => {
+      const t = [{ id: "opening", role: "user", content: "My claim." }, turns[0], { id: "reply", role: "user", content: "Quiet rooms exist at home." }] as DebateTurn[];
+      const f = feedback(); f.rubric.rebuttalQuality.evidence = [
+        { turnId: "opening", excerpt: "My claim." }, { turnId: "reply", excerpt: "Quiet rooms exist at home." },
+        { turnId: "opponent", excerpt: "But students need a quiet place." }] as never;
+      const r = recommendDrill(f, t, "beginner", [DRILL_TEMPLATES.counterargument.version], "m");
+      expect(r?.citedTurnId).toBe("reply");
+      expect(r?.exercise.references.map(x => x.turnId)).toEqual(["reply", "opponent"]);
+      f.rubric.rebuttalQuality.evidence = f.rubric.rebuttalQuality.evidence.filter(e => e.turnId !== "reply");
+      expect(status(f, t).counterargument).toBe("no_cited_opposing_excerpt");
+    });
+    it("agrees with recommendDrill on which family is chosen", () => {
+      for (const family of ["counterargument", "warrant", "repair"] as const) {
+        const approved = [DRILL_TEMPLATES[family].version];
+        const eligible = status(feedback(), turns, approved)[family] === "eligible";
+        expect(!!recommendDrill(feedback(), turns, "beginner", approved, "m")).toBe(eligible);
+      }
+    });
   });
 });

@@ -78,3 +78,8 @@ next-env.d.ts
 
 # Sentry Config File
 .env.sentry-build-plugin
+
+# Local tool output (screenshots, recordings, agent config) — not app code
+/output/
+/.playwright-cli/
+/.kilo/

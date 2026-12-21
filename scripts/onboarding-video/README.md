@@ -1,5 +1,10 @@
 # Onboarding video: how to recreate it
 
+> **Newer version:** a two-minute animated video and a 30-second social cut now live in
+> [`video/`](../../video/README.md), with the script in
+> [`docs/ONBOARDING_VIDEO.md`](../../docs/ONBOARDING_VIDEO.md). This folder is the
+> older still-image recipe, kept for reference.
+
 This folder keeps the recipe for **"Debate Master – Your First Debate"**, a 3.5-minute
 narrated walkthrough of the web app for new users. The recipe is the narration, the
 scene list and the build scripts. The working files (screenshots, voice clips,

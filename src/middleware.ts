@@ -127,6 +127,6 @@ export const config = {
      * /.well-known/* (Android asset-link verification must stay fast and
      * must never depend on an auth round-trip).
      */
-    "/((?!_next/static|_next/image|favicon.ico|\\.well-known|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|\\.well-known|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|mp4)$).*)",
   ],
 };

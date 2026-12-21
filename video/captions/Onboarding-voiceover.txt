@@ -1,31 +1,31 @@
 [00:00] Ever lose an argument you knew you should have won? Strong arguments take practice.
 
-[00:08] Meet Debate Master. It's structured debate practice against an AI opponent.
+[00:06] Meet Debate Master. It's structured debate practice against an AI opponent.
 
-[00:14] You argue. It argues back. Then it coaches you. Select Start a debate.
+[00:12] You argue. It argues back. Then it coaches you. Select Start a debate.
 
-[00:21] First, create your free account. Confirm your email, then sign in.
+[00:19] First, create your free account. Confirm your email, then sign in.
 
-[00:28] Choose AI Persona to practice on your own. Then pick your side. Pro argues for the motion. Con argues against it.
+[00:24] Choose AI Persona to practice on your own. Then pick your side. Pro argues for the motion. Con argues against it.
 
-[00:37] Next, pick your motion. That's the statement you will debate. Choose one from the list, or write your own.
+[00:33] Next, pick your motion. That's the statement you will debate. Choose one from the list, or write your own.
 
-[00:46] Now choose your AI opponent. Each of the six has a different debating style.
+[00:41] Now choose your AI opponent. Each of the six has a different debating style.
 
-[00:53] Check your choices. Then select Step Onto the Stage.
+[00:47] Check your choices. Then select Step Onto the Stage.
 
-[00:59] You speak first. Type your opening argument and submit it. Your opponent answers right away.
+[00:52] You speak first. Type your opening argument and submit it. Your opponent answers right away.
 
-[01:07] Next, answer their strongest points. Then close your case. The progress bar shows where you are.
+[00:58] Next, answer their strongest points. Then close your case. The progress bar shows where you are.
 
-[01:15] When you finish, select Get Feedback.
+[01:06] When you finish, select Get Feedback.
 
-[01:19] Your AI coach gives you a score out of ten. You also see your strongest moment, and one priority to improve.
+[01:10] Your AI coach gives you a score out of ten. You also see your strongest moment, and one priority to improve.
 
-[01:28] Every debate is saved in My Debates. Reopen any of them, and watch your scores change over time.
+[01:18] Every debate is saved in My Debates. Reopen any of them, and watch your scores change over time.
 
-[01:36] Each debate builds four skills. Argument, evidence, rebuttal, and rhetoric.
+[01:25] Each debate builds four skills. Argument, evidence, rebuttal, and rhetoric.
 
-[01:43] It's free to start, with three debates every month.
+[01:32] It's free to start, with three debates every month.
 
-[01:48] Ready to make your case? Start your first debate at debate master P S I, dot vercel, dot app.
+[01:36] Ready to make your case? Start your first debate at debate master P S I, dot vercel, dot app.

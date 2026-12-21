@@ -75,5 +75,5 @@ for (const name of ["main", "social"]) {
     .join("\n\n");
   writeFileSync(path.join(outDir, `${script.id}-voiceover.txt`), voiceover + "\n");
 
-  console.log(`${script.id}: ${totalSeconds(script)}s, ${script.scenes.length} scenes`);
+  console.log(`${script.id}: ${totalSeconds(script).toFixed(1)}s, ${script.scenes.length} scenes`);
 }

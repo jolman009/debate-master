@@ -1,6 +1,6 @@
 # Debate Master onboarding video package
 
-Everything needed to produce **"Debate Master: Your First Debate"** (16:9, 1 min 58 s)
+Everything needed to produce **"Debate Master: Your First Debate"** (16:9, 1 min 46 s)
 and its 30-second vertical cut for social media.
 
 - **Video code:** [`video/`](../video/README.md), a Remotion (React) project that renders both videos.
@@ -29,35 +29,36 @@ Items marked **[CONFIRM]** could not be checked from the code alone.
 
 | Part | Time | What happens |
 |---|---|---|
-| **Hook** | 0:00–0:08 | A relatable problem: losing an argument you should have won. |
-| **Meet Debate Master** | 0:08–0:21 | Name, one-line promise, and the loop: you argue, it argues back, it coaches you. |
-| **First debate** | 0:21–1:28 | Create an account, choose format and side, pick a motion, pick an opponent, review, open, rebut and close, get feedback. |
-| **Benefits and progress** | 1:28–1:48.5 | Debates are saved and scores can be compared; four skills are scored; free to start. |
-| **Call to action** | 1:48.5–1:58.5 | "Start your first debate at debate-master-psi.vercel.app". |
+| **Hook** | 0:00–0:06 | A relatable problem: losing an argument you should have won. |
+| **Meet Debate Master** | 0:06–0:19.1 | Name, one-line promise, and the loop: you argue, it argues back, it coaches you. |
+| **First debate** | 0:19.1–1:18.7 | Create an account, choose format and side, pick a motion, pick an opponent, review, open, rebut and close, get feedback. |
+| **Benefits and progress** | 1:18.7–1:36.9 | Debates are saved and scores can be compared; four skills are scored; free to start. |
+| **Call to action** | 1:36.9–1:46 | "Start your first debate at debate-master-psi.vercel.app". |
 
-The walkthrough runs three seconds past the 85-second mark in the brief so the feedback
-screen gets a full scene. The total stays under two minutes.
+Each scene lasts as long as its narration plus about a second of breathing room, so the
+sections land a little earlier than the times in the original brief. The total stays
+inside the 90 to 120 second target.
 
 ## 2. Scene-by-scene script (16:9)
 
 | # | Time | On-screen visuals | Voiceover | On-screen text | Animation |
 |---|---|---|---|---|---|
-| 1 | 0:00.0–0:08.0 (8s) | Full-screen text on the navy stage. | Ever lose an argument you knew you should have won? Strong arguments take practice. | SOUND FAMILIAR?<br>Struggling to build strong arguments? | Words rise in one at a time; the key phrase turns gold and gets an underline. Fade to navy. |
-| 2 | 0:08.0–0:14.0 (6s) | Logo on the navy stage. | Meet Debate Master. It's structured debate practice against an AI opponent. | Meet Debate Master<br>Structured debate practice against an AI opponent | Logo pops in with a small bounce; headline rises word by word; tagline fades up. |
-| 3 | 0:14.0–0:21.0 (7s) | Screenshot `01-home.png` in a browser window. | You argue. It argues back. Then it coaches you. Select Start a debate. | Argue. Get challenged. Get coached.<br>Select Start a debate<br>HOW IT WORKS | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
-| 4 | 0:21.0–0:28.5 (7.5s) | Screenshot `02-sign-in.png` in a browser window. | First, create your free account. Confirm your email, then sign in. | Create your free account<br>New here? Choose "Need an account? Create one"<br>GET STARTED | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
-| 5 | 0:28.5–0:37.5 (9s) | Screenshot `03-format.png` in a browser window. | Choose AI Persona to practice on your own. Then pick your side. Pro argues for the motion. Con argues against it. | Choose AI Persona, then pick your side<br>Pro argues for the motion. Con argues against it.<br>STEP 1 OF 4 · FORMAT | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
-| 6 | 0:37.5–0:46.0 (8.5s) | Screenshot `04-motion.png` in a browser window. | Next, pick your motion. That's the statement you will debate. Choose one from the list, or write your own. | Pick your motion<br>A motion is the statement you will debate<br>STEP 2 OF 4 · MOTION | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
-| 7 | 0:46.0–0:53.0 (7s) | Screenshot `05-opponent.png` in a browser window. | Now choose your AI opponent. Each of the six has a different debating style. | Choose your AI opponent<br>Six personas. Six debating styles.<br>STEP 3 OF 4 · OPPONENT | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
-| 8 | 0:53.0–0:59.0 (6s) | Screenshot `06-review.png` in a browser window. | Check your choices. Then select Step Onto the Stage. | Check your choices and begin<br>Select Step Onto the Stage<br>STEP 4 OF 4 · REVIEW | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
-| 9 | 0:59.0–1:07.0 (8s) | Screenshot `07-opening.png` in a browser window. | You speak first. Type your opening argument and submit it. Your opponent answers right away. | Make your opening case<br>Type your argument, then submit<br>THE DEBATE · OPENING | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
-| 10 | 1:07.0–1:15.0 (8s) | Screenshot `08-rebuttal.png` in a browser window. | Next, answer their strongest points. Then close your case. The progress bar shows where you are. | Answer their strongest points<br>The progress bar shows your current phase<br>THE DEBATE · REBUTTAL | Window slides up; camera zooms to the outlined area; gold callout appears. |
-| 11 | 1:15.0–1:19.5 (4.5s) | Screenshot `09-get-feedback.png` in a browser window. | When you finish, select Get Feedback. | Finish, then ask for feedback<br>Select Get Feedback<br>THE DEBATE · FINISH | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
-| 12 | 1:19.5–1:28.0 (8.5s) | Screenshot `10-feedback.png` in a browser window. | Your AI coach gives you a score out of ten. You also see your strongest moment, and one priority to improve. | See your scores and coaching<br>Strongest moment + one priority improvement<br>AI COACH · FEEDBACK | Window slides up; camera zooms to the outlined area; gold callout appears. |
-| 13 | 1:28.0–1:36.0 (8s) | Screenshot `11-my-debates.png` in a browser window. | Every debate is saved in My Debates. Reopen any of them, and watch your scores change over time. | Every debate is saved<br>Compare your scores from one debate to the next<br>YOUR PROGRESS · MY DEBATES | Window slides up; camera zooms to the outlined area; gold callout appears. |
-| 14 | 1:36.0–1:43.0 (7s) | Four skill cards in a grid. | Each debate builds four skills. Argument, evidence, rebuttal, and rhetoric. | WHAT YOU PRACTICE<br>Four skills, scored every time<br>Argument Strength · Evidence Usage · Rebuttal Quality · Rhetorical Skill | Items slide up one after another, each with a gold tick. |
-| 15 | 1:43.0–1:48.5 (5.5s) | Full-screen text on the navy stage. | It's free to start, with three debates every month. | FREE TO START<br>3 debates every month, free | Words rise in one at a time; the key phrase turns gold and gets an underline. Fade to navy. |
-| 16 | 1:48.5–1:58.5 (10s) | End card with logo and web address. | Ready to make your case? Start your first debate at debate-master-psi.vercel.app. | Start your first debate<br>Free to start · 3 debates every month<br>debate-master-psi.vercel.app | Logo, headline, then the address button rises with a slow gold pulse. Holds to the last frame. |
+| 1 | 0:00.0–0:06.0 (6s) | Full-screen text on the navy stage. | Ever lose an argument you knew you should have won? Strong arguments take practice. | SOUND FAMILIAR?<br>Struggling to build strong arguments? | Words rise in one at a time; the key phrase turns gold and gets an underline. Fade to navy. |
+| 2 | 0:06.0–0:12.1 (6.1s) | Logo on the navy stage. | Meet Debate Master. It's structured debate practice against an AI opponent. | Meet Debate Master<br>Structured debate practice against an AI opponent | Logo pops in with a small bounce; headline rises word by word; tagline fades up. |
+| 3 | 0:12.1–0:19.1 (7s) | Screenshot `01-home.png` in a browser window. | You argue. It argues back. Then it coaches you. Select Start a debate. | Argue. Get challenged. Get coached.<br>Select Start a debate<br>HOW IT WORKS | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
+| 4 | 0:19.1–0:24.8 (5.7s) | Screenshot `02-sign-in.png` in a browser window. | First, create your free account. Confirm your email, then sign in. | Create your free account<br>New here? Choose "Need an account? Create one"<br>GET STARTED | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
+| 5 | 0:24.8–0:33.9 (9.1s) | Screenshot `03-format.png` in a browser window. | Choose AI Persona to practice on your own. Then pick your side. Pro argues for the motion. Con argues against it. | Choose AI Persona, then pick your side<br>Pro argues for the motion. Con argues against it.<br>STEP 1 OF 4 · FORMAT | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
+| 6 | 0:33.9–0:41.2 (7.3s) | Screenshot `04-motion.png` in a browser window. | Next, pick your motion. That's the statement you will debate. Choose one from the list, or write your own. | Pick your motion<br>A motion is the statement you will debate<br>STEP 2 OF 4 · MOTION | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
+| 7 | 0:41.2–0:47.0 (5.8s) | Screenshot `05-opponent.png` in a browser window. | Now choose your AI opponent. Each of the six has a different debating style. | Choose your AI opponent<br>Six personas. Six debating styles.<br>STEP 3 OF 4 · OPPONENT | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
+| 8 | 0:47.0–0:52.2 (5.2s) | Screenshot `06-review.png` in a browser window. | Check your choices. Then select Step Onto the Stage. | Check your choices and begin<br>Select Step Onto the Stage<br>STEP 4 OF 4 · REVIEW | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
+| 9 | 0:52.2–0:58.9 (6.7s) | Screenshot `07-opening.png` in a browser window. | You speak first. Type your opening argument and submit it. Your opponent answers right away. | Make your opening case<br>Type your argument, then submit<br>THE DEBATE · OPENING | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
+| 10 | 0:58.9–1:06.5 (7.6s) | Screenshot `08-rebuttal.png` in a browser window. | Next, answer their strongest points. Then close your case. The progress bar shows where you are. | Answer their strongest points<br>The progress bar shows your current phase<br>THE DEBATE · REBUTTAL | Window slides up; camera zooms to the outlined area; gold callout appears. |
+| 11 | 1:06.5–1:10.7 (4.2s) | Screenshot `09-get-feedback.png` in a browser window. | When you finish, select Get Feedback. | Finish, then ask for feedback<br>Select Get Feedback<br>THE DEBATE · FINISH | Window slides up; camera zooms to the outlined area; gold callout appears; pointer glides in and clicks. |
+| 12 | 1:10.7–1:18.7 (8s) | Screenshot `10-feedback.png` in a browser window. | Your AI coach gives you a score out of ten. You also see your strongest moment, and one priority to improve. | See your scores and coaching<br>Strongest moment + one priority improvement<br>AI COACH · FEEDBACK | Window slides up; camera zooms to the outlined area; gold callout appears. |
+| 13 | 1:18.7–1:25.8 (7.1s) | Screenshot `11-my-debates.png` in a browser window. | Every debate is saved in My Debates. Reopen any of them, and watch your scores change over time. | Every debate is saved<br>Compare your scores from one debate to the next<br>YOUR PROGRESS · MY DEBATES | Window slides up; camera zooms to the outlined area; gold callout appears. |
+| 14 | 1:25.8–1:32.8 (7s) | Four skill cards in a grid. | Each debate builds four skills. Argument, evidence, rebuttal, and rhetoric. | WHAT YOU PRACTICE<br>Four skills, scored every time<br>Argument Strength · Evidence Usage · Rebuttal Quality · Rhetorical Skill | Items slide up one after another, each with a gold tick. |
+| 15 | 1:32.8–1:36.9 (4.1s) | Full-screen text on the navy stage. | It's free to start, with three debates every month. | FREE TO START<br>3 debates every month, free | Words rise in one at a time; the key phrase turns gold and gets an underline. Fade to navy. |
+| 16 | 1:36.9–1:46.0 (9.1s) | End card with logo and web address. | Ready to make your case? Start your first debate at debate-master-psi.vercel.app. | Start your first debate<br>Free to start · 3 debates every month<br>debate-master-psi.vercel.app | Logo, headline, then the address button rises with a slow gold pulse. Holds to the last frame. |
 
 Every scene fades in from the navy stage and back out. A gold progress bar runs along
 the bottom edge for the whole video. Captions are burned in for every narrated line.

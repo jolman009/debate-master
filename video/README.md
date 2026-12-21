@@ -4,7 +4,7 @@ Renders two videos from one set of components:
 
 | Composition | Size | Length | Output |
 |---|---|---|---|
-| `Onboarding` | 1920 × 1080 (16:9) | 1 min 58 s | `out/debate-master-onboarding.mp4` |
+| `Onboarding` | 1920 × 1080 (16:9) | 1 min 46 s | `out/debate-master-onboarding.mp4` |
 | `OnboardingSocial` | 1080 × 1920 (9:16) | 30 s | `out/debate-master-onboarding-social.mp4` |
 
 The full script, shot list and design notes are in

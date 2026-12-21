@@ -1,0 +1,147 @@
+1
+00:00:00,350 --> 00:00:03,836
+Ever lose an argument you knew you should
+have won?
+
+2
+00:00:03,836 --> 00:00:06,020
+Strong arguments take practice.
+
+3
+00:00:08,350 --> 00:00:09,935
+Meet Debate Master.
+
+4
+00:00:09,935 --> 00:00:13,950
+It's structured debate practice against an
+AI opponent.
+
+5
+00:00:14,350 --> 00:00:18,370
+You argue. It argues back. Then it coaches
+you.
+
+6
+00:00:18,370 --> 00:00:20,950
+Select Start a debate.
+
+7
+00:00:21,350 --> 00:00:23,542
+First, create your free account.
+
+8
+00:00:23,542 --> 00:00:26,700
+Confirm your email, then sign in.
+
+9
+00:00:28,850 --> 00:00:31,925
+Choose AI Persona to practice on your own.
+
+10
+00:00:31,925 --> 00:00:33,633
+Then pick your side.
+
+11
+00:00:33,633 --> 00:00:37,450
+Pro argues for the motion. Con argues
+against it.
+
+12
+00:00:37,850 --> 00:00:39,293
+Next, pick your motion.
+
+13
+00:00:39,293 --> 00:00:41,314
+That's the statement you will debate.
+
+14
+00:00:41,314 --> 00:00:44,800
+Choose one from the list, or write your
+own.
+
+15
+00:00:46,350 --> 00:00:48,161
+Now choose your AI opponent.
+
+16
+00:00:48,161 --> 00:00:51,780
+Each of the six has a different debating
+style.
+
+17
+00:00:53,350 --> 00:00:54,881
+Check your choices.
+
+18
+00:00:54,881 --> 00:00:58,160
+Then select Step Onto the Stage.
+
+19
+00:00:59,350 --> 00:01:00,639
+You speak first.
+
+20
+00:01:00,639 --> 00:01:03,217
+Type your opening argument and submit it.
+
+21
+00:01:03,217 --> 00:01:05,750
+Your opponent answers right away.
+
+22
+00:01:07,350 --> 00:01:09,437
+Next, answer their strongest points.
+
+23
+00:01:09,437 --> 00:01:11,177
+Then close your case.
+
+24
+00:01:11,177 --> 00:01:14,560
+The progress bar shows where you are.
+
+25
+00:01:15,350 --> 00:01:18,720
+When you finish, select Get Feedback.
+
+26
+00:01:19,850 --> 00:01:23,236
+Your AI coach gives you a score out of
+ten.
+
+27
+00:01:23,236 --> 00:01:27,530
+You also see your strongest moment, and
+one priority to improve.
+
+28
+00:01:28,350 --> 00:01:30,826
+Every debate is saved in My Debates.
+
+29
+00:01:30,826 --> 00:01:35,140
+Reopen any of them, and watch your scores
+change over time.
+
+30
+00:01:36,350 --> 00:01:39,365
+Each debate builds four skills.
+
+31
+00:01:39,365 --> 00:01:42,950
+Argument, evidence, rebuttal, and
+rhetoric.
+
+32
+00:01:43,350 --> 00:01:47,110
+It's free to start, with three debates
+every month.
+
+33
+00:01:48,850 --> 00:01:51,707
+Ready to make your case?
+
+34
+00:01:51,707 --> 00:01:55,640
+Start your first debate at
+debate-master-psi.vercel.app.

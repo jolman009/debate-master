@@ -1,0 +1,29 @@
+1
+00:00:00,350 --> 00:00:02,950
+Losing arguments you should win?
+
+2
+00:00:03,350 --> 00:00:07,350
+Practice against an AI opponent with
+Debate Master.
+
+3
+00:00:08,350 --> 00:00:11,300
+Pick a motion. Pick a side.
+
+4
+00:00:12,850 --> 00:00:16,220
+Make your case. It argues back.
+
+5
+00:00:18,350 --> 00:00:22,350
+Then get a score, and coaching on what to
+fix.
+
+6
+00:00:23,850 --> 00:00:27,282
+Three free debates a month.
+
+7
+00:00:27,282 --> 00:00:29,950
+Start at debate-master-psi.vercel.app.

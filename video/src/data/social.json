@@ -1,0 +1,114 @@
+{
+  "id": "OnboardingSocial",
+  "title": "Debate Master: 30-second social cut",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "audioPrefix": "social",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "title",
+      "section": "Hook",
+      "seconds": 3,
+      "eyebrow": "BE HONEST",
+      "headline": "Losing arguments you should win?",
+      "emphasis": "should win?",
+      "voice": [
+        "Losing arguments you should win?"
+      ],
+      "voiceSeconds": 2.12
+    },
+    {
+      "id": "opponent",
+      "kind": "shot",
+      "section": "Solution",
+      "seconds": 5,
+      "shot": "05-opponent.png",
+      "label": "DEBATE MASTER",
+      "headline": "Practice against an AI opponent",
+      "focus": {
+        "x": 0.2,
+        "y": 0.25,
+        "w": 0.6,
+        "h": 0.55
+      },
+      "voice": [
+        "Practice against an AI opponent with Debate Master."
+      ],
+      "voiceSeconds": 3.4
+    },
+    {
+      "id": "motion",
+      "kind": "shot",
+      "section": "Walkthrough",
+      "seconds": 4.5,
+      "shot": "04-motion.png",
+      "label": "STEP 1",
+      "headline": "Pick a motion. Pick a side.",
+      "focus": {
+        "x": 0.2,
+        "y": 0.25,
+        "w": 0.6,
+        "h": 0.5
+      },
+      "voice": [
+        "Pick a motion. Pick a side."
+      ],
+      "voiceSeconds": 2.35
+    },
+    {
+      "id": "debate",
+      "kind": "shot",
+      "section": "Walkthrough",
+      "seconds": 5.5,
+      "shot": "08-rebuttal.png",
+      "label": "STEP 2",
+      "headline": "Make your case. It argues back.",
+      "focus": {
+        "x": 0.2,
+        "y": 0.2,
+        "w": 0.6,
+        "h": 0.6
+      },
+      "voice": [
+        "Make your case. It argues back."
+      ],
+      "voiceSeconds": 2.77
+    },
+    {
+      "id": "feedback",
+      "kind": "shot",
+      "section": "Walkthrough",
+      "seconds": 5.5,
+      "shot": "10-feedback.png",
+      "label": "STEP 3",
+      "headline": "Get scored. Get coached.",
+      "focus": {
+        "x": 0.2,
+        "y": 0.2,
+        "w": 0.6,
+        "h": 0.55
+      },
+      "voice": [
+        "Then get a score, and coaching on what to fix."
+      ],
+      "voiceSeconds": 3.4
+    },
+    {
+      "id": "cta",
+      "kind": "end",
+      "section": "Call to action",
+      "seconds": 6.5,
+      "headline": "3 free debates a month",
+      "url": "debate-master-psi.vercel.app",
+      "sub": "Start your first debate today",
+      "voice": [
+        "Three free debates a month.",
+        "Start at debate-master-psi.vercel.app."
+      ],
+      "say": "Three free debates a month. Start at debate master P S I, dot vercel, dot app.",
+      "voiceSeconds": 5.72
+    }
+  ]
+}

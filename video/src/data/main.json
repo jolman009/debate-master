@@ -1,0 +1,350 @@
+{
+  "id": "Onboarding",
+  "title": "Debate Master: Your First Debate",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audioPrefix": "main",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "title",
+      "section": "Hook",
+      "seconds": 8,
+      "eyebrow": "SOUND FAMILIAR?",
+      "headline": "Struggling to build strong arguments?",
+      "emphasis": "strong arguments",
+      "voice": [
+        "Ever lose an argument you knew you should have won?",
+        "Strong arguments take practice."
+      ],
+      "voiceSeconds": 5.07
+    },
+    {
+      "id": "meet",
+      "kind": "brand",
+      "section": "Meet Debate Master",
+      "seconds": 6,
+      "headline": "Meet Debate Master",
+      "sub": "Structured debate practice against an AI opponent",
+      "voice": [
+        "Meet Debate Master.",
+        "It's structured debate practice against an AI opponent."
+      ],
+      "voiceSeconds": 5.15
+    },
+    {
+      "id": "home",
+      "kind": "shot",
+      "section": "Meet Debate Master",
+      "seconds": 7,
+      "shot": "01-home.png",
+      "label": "HOW IT WORKS",
+      "headline": "Argue. Get challenged. Get coached.",
+      "focus": {
+        "x": 0.05,
+        "y": 0.52,
+        "w": 0.2,
+        "h": 0.12
+      },
+      "callout": "Select Start a debate",
+      "click": {
+        "x": 0.13,
+        "y": 0.58
+      },
+      "voice": [
+        "You argue. It argues back. Then it coaches you.",
+        "Select Start a debate."
+      ],
+      "voiceSeconds": 6.03
+    },
+    {
+      "id": "sign-in",
+      "kind": "shot",
+      "section": "First debate",
+      "seconds": 7.5,
+      "shot": "02-sign-in.png",
+      "label": "GET STARTED",
+      "headline": "Create your free account",
+      "focus": {
+        "x": 0.33,
+        "y": 0.2,
+        "w": 0.34,
+        "h": 0.62
+      },
+      "callout": "New here? Choose \"Need an account? Create one\"",
+      "click": {
+        "x": 0.5,
+        "y": 0.78
+      },
+      "voice": [
+        "First, create your free account.",
+        "Confirm your email, then sign in."
+      ],
+      "voiceSeconds": 4.75
+    },
+    {
+      "id": "format",
+      "kind": "shot",
+      "section": "First debate",
+      "seconds": 9,
+      "shot": "03-format.png",
+      "label": "STEP 1 OF 4 · FORMAT",
+      "headline": "Choose AI Persona, then pick your side",
+      "focus": {
+        "x": 0.2,
+        "y": 0.3,
+        "w": 0.6,
+        "h": 0.5
+      },
+      "callout": "Pro argues for the motion. Con argues against it.",
+      "click": {
+        "x": 0.36,
+        "y": 0.68
+      },
+      "voice": [
+        "Choose AI Persona to practice on your own.",
+        "Then pick your side.",
+        "Pro argues for the motion. Con argues against it."
+      ],
+      "voiceSeconds": 8.2
+    },
+    {
+      "id": "motion",
+      "kind": "shot",
+      "section": "First debate",
+      "seconds": 8.5,
+      "shot": "04-motion.png",
+      "label": "STEP 2 OF 4 · MOTION",
+      "headline": "Pick your motion",
+      "focus": {
+        "x": 0.2,
+        "y": 0.25,
+        "w": 0.6,
+        "h": 0.5
+      },
+      "callout": "A motion is the statement you will debate",
+      "click": {
+        "x": 0.38,
+        "y": 0.5
+      },
+      "voice": [
+        "Next, pick your motion.",
+        "That's the statement you will debate.",
+        "Choose one from the list, or write your own."
+      ],
+      "voiceSeconds": 6.35
+    },
+    {
+      "id": "opponent",
+      "kind": "shot",
+      "section": "First debate",
+      "seconds": 7,
+      "shot": "05-opponent.png",
+      "label": "STEP 3 OF 4 · OPPONENT",
+      "headline": "Choose your AI opponent",
+      "focus": {
+        "x": 0.2,
+        "y": 0.25,
+        "w": 0.6,
+        "h": 0.55
+      },
+      "callout": "Six personas. Six debating styles.",
+      "click": {
+        "x": 0.33,
+        "y": 0.45
+      },
+      "voice": [
+        "Now choose your AI opponent.",
+        "Each of the six has a different debating style."
+      ],
+      "voiceSeconds": 4.83
+    },
+    {
+      "id": "review",
+      "kind": "shot",
+      "section": "First debate",
+      "seconds": 6,
+      "shot": "06-review.png",
+      "label": "STEP 4 OF 4 · REVIEW",
+      "headline": "Check your choices and begin",
+      "focus": {
+        "x": 0.5,
+        "y": 0.78,
+        "w": 0.3,
+        "h": 0.12
+      },
+      "callout": "Select Step Onto the Stage",
+      "click": {
+        "x": 0.7,
+        "y": 0.84
+      },
+      "voice": [
+        "Check your choices.",
+        "Then select Step Onto the Stage."
+      ],
+      "voiceSeconds": 4.21
+    },
+    {
+      "id": "opening",
+      "kind": "shot",
+      "section": "First debate",
+      "seconds": 8,
+      "shot": "07-opening.png",
+      "label": "THE DEBATE · OPENING",
+      "headline": "Make your opening case",
+      "focus": {
+        "x": 0.2,
+        "y": 0.6,
+        "w": 0.6,
+        "h": 0.32
+      },
+      "callout": "Type your argument, then submit",
+      "click": {
+        "x": 0.74,
+        "y": 0.88
+      },
+      "voice": [
+        "You speak first.",
+        "Type your opening argument and submit it.",
+        "Your opponent answers right away."
+      ],
+      "voiceSeconds": 5.8
+    },
+    {
+      "id": "rebuttal",
+      "kind": "shot",
+      "section": "First debate",
+      "seconds": 8,
+      "shot": "08-rebuttal.png",
+      "label": "THE DEBATE · REBUTTAL",
+      "headline": "Answer their strongest points",
+      "focus": {
+        "x": 0.2,
+        "y": 0.06,
+        "w": 0.6,
+        "h": 0.14
+      },
+      "callout": "The progress bar shows your current phase",
+      "voice": [
+        "Next, answer their strongest points.",
+        "Then close your case.",
+        "The progress bar shows where you are."
+      ],
+      "voiceSeconds": 6.61
+    },
+    {
+      "id": "get-feedback",
+      "kind": "shot",
+      "section": "First debate",
+      "seconds": 4.5,
+      "shot": "09-get-feedback.png",
+      "label": "THE DEBATE · FINISH",
+      "headline": "Finish, then ask for feedback",
+      "focus": {
+        "x": 0.35,
+        "y": 0.7,
+        "w": 0.3,
+        "h": 0.14
+      },
+      "callout": "Select Get Feedback",
+      "click": {
+        "x": 0.5,
+        "y": 0.77
+      },
+      "voice": [
+        "When you finish, select Get Feedback."
+      ],
+      "voiceSeconds": 2.77
+    },
+    {
+      "id": "feedback",
+      "kind": "shot",
+      "section": "First debate",
+      "seconds": 8.5,
+      "shot": "10-feedback.png",
+      "label": "AI COACH · FEEDBACK",
+      "headline": "See your scores and coaching",
+      "focus": {
+        "x": 0.2,
+        "y": 0.2,
+        "w": 0.6,
+        "h": 0.55
+      },
+      "callout": "Strongest moment + one priority improvement",
+      "voice": [
+        "Your AI coach gives you a score out of ten.",
+        "You also see your strongest moment, and one priority to improve."
+      ],
+      "voiceSeconds": 7.08
+    },
+    {
+      "id": "my-debates",
+      "kind": "shot",
+      "section": "Benefits",
+      "seconds": 8,
+      "shot": "11-my-debates.png",
+      "label": "YOUR PROGRESS · MY DEBATES",
+      "headline": "Every debate is saved",
+      "focus": {
+        "x": 0.15,
+        "y": 0.12,
+        "w": 0.7,
+        "h": 0.3
+      },
+      "callout": "Compare your scores from one debate to the next",
+      "voice": [
+        "Every debate is saved in My Debates.",
+        "Reopen any of them, and watch your scores change over time."
+      ],
+      "voiceSeconds": 6.19
+    },
+    {
+      "id": "skills",
+      "kind": "list",
+      "section": "Benefits",
+      "seconds": 7,
+      "eyebrow": "WHAT YOU PRACTICE",
+      "headline": "Four skills, scored every time",
+      "items": [
+        "Argument Strength",
+        "Evidence Usage",
+        "Rebuttal Quality",
+        "Rhetorical Skill"
+      ],
+      "voice": [
+        "Each debate builds four skills.",
+        "Argument, evidence, rebuttal, and rhetoric."
+      ],
+      "voiceSeconds": 6.03
+    },
+    {
+      "id": "free",
+      "kind": "title",
+      "section": "Benefits",
+      "seconds": 5.5,
+      "eyebrow": "FREE TO START",
+      "headline": "3 debates every month, free",
+      "emphasis": "free",
+      "voice": [
+        "It's free to start, with three debates every month."
+      ],
+      "voiceSeconds": 3.16
+    },
+    {
+      "id": "cta",
+      "kind": "end",
+      "section": "Call to action",
+      "seconds": 10,
+      "headline": "Start your first debate",
+      "url": "debate-master-psi.vercel.app",
+      "sub": "Free to start · 3 debates every month",
+      "voice": [
+        "Ready to make your case?",
+        "Start your first debate at debate-master-psi.vercel.app."
+      ],
+      "say": "Ready to make your case? Start your first debate at debate master P S I, dot vercel, dot app.",
+      "voiceSeconds": 6.19
+    }
+  ]
+}

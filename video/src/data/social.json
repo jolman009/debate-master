@@ -28,10 +28,10 @@
       "label": "DEBATE MASTER",
       "headline": "Practice against an AI opponent",
       "focus": {
-        "x": 0.2,
-        "y": 0.25,
-        "w": 0.6,
-        "h": 0.55
+        "x": 0.19,
+        "y": 0.4,
+        "w": 0.62,
+        "h": 0.41
       },
       "voice": [
         "Practice against an AI opponent with Debate Master."
@@ -47,10 +47,10 @@
       "label": "STEP 1",
       "headline": "Pick a motion. Pick a side.",
       "focus": {
-        "x": 0.2,
-        "y": 0.25,
-        "w": 0.6,
-        "h": 0.5
+        "x": 0.19,
+        "y": 0.6,
+        "w": 0.62,
+        "h": 0.3
       },
       "voice": [
         "Pick a motion. Pick a side."
@@ -66,10 +66,10 @@
       "label": "STEP 2",
       "headline": "Make your case. It argues back.",
       "focus": {
-        "x": 0.2,
-        "y": 0.2,
-        "w": 0.6,
-        "h": 0.6
+        "x": 0.235,
+        "y": 0.42,
+        "w": 0.53,
+        "h": 0.34
       },
       "voice": [
         "Make your case. It argues back."
@@ -85,10 +85,10 @@
       "label": "STEP 3",
       "headline": "Get scored. Get coached.",
       "focus": {
-        "x": 0.2,
-        "y": 0.2,
-        "w": 0.6,
-        "h": 0.55
+        "x": 0.235,
+        "y": 0.42,
+        "w": 0.53,
+        "h": 0.5
       },
       "voice": [
         "Then get a score, and coaching on what to fix."

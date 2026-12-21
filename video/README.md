@@ -38,14 +38,39 @@ npm run render
 `render` rebuilds the captions, then writes both MP4 files to `out/`. The first run
 downloads a small browser that Remotion uses for rendering.
 
-## What you need to add
+## Screenshots
 
-**Screenshots.** Put the 11 files listed in the shot list into `public/shots/`. Until a
-file is there, its scene shows a "SCREENSHOT NEEDED" panel with the file name, so the
-video still previews and renders.
+The 11 screenshots in `public/shots/` are the app's real screens, run locally with
+made-up sample debates. To retake them after the app's design changes, use three
+terminals, starting from the repository root.
 
-**Music (optional).** Save a licensed track as `public/audio/music.mp3`. It is looped
-quietly under the narration.
+Terminal 1, the sample backend:
+
+```bash
+node video/scripts/shots/fake-backend.mjs
+```
+
+Terminal 2, the app pointed at it (PowerShell users: set these as `$env:NAME="value"` first):
+
+```bash
+NEXT_PUBLIC_SUPABASE_URL=http://localhost:54399 NEXT_PUBLIC_SUPABASE_ANON_KEY=sample GEMINI_API_KEY=sample STRIPE_SECRET_KEY=sk_test_sample STRIPE_PRICE_ID=price_sample npx next dev -p 3211
+```
+
+Terminal 3, the capture:
+
+```bash
+node video/scripts/shots/capture.cjs
+```
+
+The two `STRIPE_` values are placeholders that make the app show the free plan, which is
+what a new user sees. The sample debate text and scores live in
+`scripts/shots/sample-data.mjs`. If a scene shows a "SCREENSHOT NEEDED" panel, its file
+is missing from `public/shots/`.
+
+## Music (optional)
+
+Save a licensed track as `public/audio/music.mp3`. It is looped quietly under the
+narration.
 
 ## Changing the video
 

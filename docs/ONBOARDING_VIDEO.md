@@ -8,7 +8,8 @@ and its 30-second vertical cut for social media.
   The tables, narration and captions below are generated from those two files. Edit the
   JSON, then run `npm run captions` in `video/`.
 - **Narration:** 22 ElevenLabs clips, already in `video/public/audio/`.
-- **Still needed from you:** 11 screenshots of the live app (section 4).
+- **Screenshots:** all 11 are in `video/public/shots/`. They show the real app screens,
+  run locally with made-up sample debates (section 4).
 
 Items marked **[CONFIRM]** could not be checked from the code alone.
 
@@ -106,45 +107,42 @@ A text-to-speech version with the web address spelled out for the voice is in
 
 The video uses still screenshots; the zooms, pointer and callouts are added in code.
 
-**Before you start**
+**How the current screenshots were made.** The app's own pages were run locally against
+a small stand-in backend that serves one sample user and five made-up debates
+(`video/scripts/shots/`). The screens are the real interface; the debate text, scores
+and account are sample content. Nothing was read from or written to the live site.
+All shots are dark theme, 1440 × 900 at double resolution, on the free plan.
 
-- [ ] Use a **test account**, never a real user's account.
-- [ ] Switch the app to the **dark theme** with the theme toggle.
-- [ ] Use Chrome. Open DevTools, turn on the device toolbar, choose **Responsive**, and set
-      **1440 × 900** with a device pixel ratio of **2**.
-- [ ] Take each shot with the device toolbar's menu: **Capture screenshot** (not "full size").
-- [ ] Hide bookmarks, extensions and anything personal.
-- [ ] Save each file under the exact name below into `video/public/shots/`.
-
-**Shots, in recording order**
-
-| # | File | Where | What must be visible |
+| # | File | Screen | What it shows |
 |---|---|---|---|
 | 1 | `01-home.png` | Home page, signed out | Headline and the **Start a debate** button |
-| 2 | `02-sign-in.png` | `/login` | The form, with **Need an account? Create one** visible; leave fields empty |
-| 3 | `03-format.png` | Setup, step Format | **AI Persona** selected and **Pro** selected |
-| 4 | `04-motion.png` | Setup, step Motion | The catalogue with one motion selected, for example **AI Regulation** |
-| 5 | `05-opponent.png` | Setup, step Opponent | All six personas, one selected |
-| 6 | `06-review.png` | Setup, step Review | Your choices and the **Step Onto the Stage** button. Turn cross-examination off under Customize format, since the video does not cover it |
-| 7 | `07-opening.png` | Debate stage, Opening | Your opening argument typed in the box, not yet submitted |
-| 8 | `08-rebuttal.png` | Debate stage, Rebuttal | The opponent's reply and the progress indicator showing Rebuttal |
-| 9 | `09-get-feedback.png` | Debate stage, after Closing | The **Get Feedback** button |
-| 10 | `10-feedback.png` | Feedback | The score out of 10, Coaching Notes, Strongest moment and Priority improvement |
-| 11 | `11-my-debates.png` | My Debates | At least two finished debates, so the progress summary shows a change **[CONFIRM it appears for your test account]** |
+| 2 | `02-sign-in.png` | Sign in | Empty form with **Need an account? Create one** |
+| 3 | `03-format.png` | Setup, step 1 Format | **AI Persona** and **Pro** selected |
+| 4 | `04-motion.png` | Setup, step 2 Motion | Catalogue with **AI Regulation** selected |
+| 5 | `05-opponent.png` | Setup, step 3 Opponent | Six personas, **The Logician** selected |
+| 6 | `06-review.png` | Setup, step 4 Review | Choices and **Step Onto the Stage** |
+| 7 | `07-opening.png` | Debate stage, Opening | An opening argument typed, not yet submitted |
+| 8 | `08-rebuttal.png` | Debate stage, Rebuttal | Both opening statements and the progress indicator |
+| 9 | `09-get-feedback.png` | Debate stage, finished | Closing statements and **Get Feedback** |
+| 10 | `10-feedback.png` | Feedback | Score out of 10, Coaching Notes, Strongest moment, Priority improvement |
+| 11 | `11-my-debates.png` | My Debates | Progress summary and two finished debates |
 
-Sample opening argument to type for shot 7, so no real opinions are needed on camera:
+**To retake them** after the app's design changes, follow "Screenshots" in
+[`video/README.md`](../video/README.md). To change what the sample debate says, edit
+`video/scripts/shots/sample-data.mjs`.
 
-> AI systems now make decisions about loans, jobs and medical care. Clear rules protect
-> people when those systems fail, and they give builders a stable target to design for.
+**To use shots from the live site instead**, capture each screen in Chrome at
+1440 × 900 with a device pixel ratio of 2, dark theme, signed in to a test account,
+and save over the files above. Then check each scene's `focus` and `click` values in
+`video/src/data/main.json`: they are fractions of the screenshot, where `x` and `y` are
+the top-left corner and `w` and `h` the size.
 
-**After adding the screenshots**
+**Differences from a live first debate [CONFIRM]**
 
-- [ ] Run `npm run studio` in `video/` and scrub through each scene.
-- [ ] Where the gold outline misses its target, adjust that scene's `focus` and `click`
-      values in `video/src/data/main.json`. They are fractions of the screenshot:
-      `x` and `y` are the top-left corner, `w` and `h` the size. The current values are
-      estimates **[CONFIRM against your screenshots]**.
-- [ ] Run `npm run render`.
+- The Review screenshot shows cross-examination switched on, which is the app's default.
+  The debate screenshots show a debate without it, and the narration does not cover it.
+- The sample account is on the free plan, so the feedback screen shows the "Free
+  Overview" label and locked Premium extras, as a new user would see them.
 
 ## 5. Design guidance
 

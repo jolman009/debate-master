@@ -42,15 +42,15 @@
       "label": "HOW IT WORKS",
       "headline": "Argue. Get challenged. Get coached.",
       "focus": {
-        "x": 0.05,
-        "y": 0.52,
-        "w": 0.2,
-        "h": 0.12
+        "x": 0.115,
+        "y": 0.585,
+        "w": 0.14,
+        "h": 0.085
       },
       "callout": "Select Start a debate",
       "click": {
-        "x": 0.13,
-        "y": 0.58
+        "x": 0.185,
+        "y": 0.627
       },
       "voice": [
         "You argue. It argues back. Then it coaches you.",
@@ -67,15 +67,15 @@
       "label": "GET STARTED",
       "headline": "Create your free account",
       "focus": {
-        "x": 0.33,
-        "y": 0.2,
-        "w": 0.34,
-        "h": 0.62
+        "x": 0.355,
+        "y": 0.14,
+        "w": 0.29,
+        "h": 0.59
       },
       "callout": "New here? Choose \"Need an account? Create one\"",
       "click": {
         "x": 0.5,
-        "y": 0.78
+        "y": 0.55
       },
       "voice": [
         "First, create your free account.",
@@ -92,15 +92,15 @@
       "label": "STEP 1 OF 4 · FORMAT",
       "headline": "Choose AI Persona, then pick your side",
       "focus": {
-        "x": 0.2,
-        "y": 0.3,
-        "w": 0.6,
-        "h": 0.5
+        "x": 0.19,
+        "y": 0.42,
+        "w": 0.62,
+        "h": 0.38
       },
       "callout": "Pro argues for the motion. Con argues against it.",
       "click": {
-        "x": 0.36,
-        "y": 0.68
+        "x": 0.3,
+        "y": 0.72
       },
       "voice": [
         "Choose AI Persona to practice on your own.",
@@ -118,15 +118,15 @@
       "label": "STEP 2 OF 4 · MOTION",
       "headline": "Pick your motion",
       "focus": {
-        "x": 0.2,
-        "y": 0.25,
-        "w": 0.6,
-        "h": 0.5
+        "x": 0.495,
+        "y": 0.645,
+        "w": 0.315,
+        "h": 0.165
       },
       "callout": "A motion is the statement you will debate",
       "click": {
-        "x": 0.38,
-        "y": 0.5
+        "x": 0.6,
+        "y": 0.72
       },
       "voice": [
         "Next, pick your motion.",
@@ -144,15 +144,15 @@
       "label": "STEP 3 OF 4 · OPPONENT",
       "headline": "Choose your AI opponent",
       "focus": {
-        "x": 0.2,
-        "y": 0.25,
-        "w": 0.6,
-        "h": 0.55
+        "x": 0.19,
+        "y": 0.4,
+        "w": 0.62,
+        "h": 0.41
       },
       "callout": "Six personas. Six debating styles.",
       "click": {
-        "x": 0.33,
-        "y": 0.45
+        "x": 0.5,
+        "y": 0.5
       },
       "voice": [
         "Now choose your AI opponent.",
@@ -169,15 +169,15 @@
       "label": "STEP 4 OF 4 · REVIEW",
       "headline": "Check your choices and begin",
       "focus": {
-        "x": 0.5,
-        "y": 0.78,
-        "w": 0.3,
-        "h": 0.12
+        "x": 0.625,
+        "y": 0.915,
+        "w": 0.185,
+        "h": 0.075
       },
       "callout": "Select Step Onto the Stage",
       "click": {
-        "x": 0.7,
-        "y": 0.84
+        "x": 0.72,
+        "y": 0.953
       },
       "voice": [
         "Check your choices.",
@@ -194,15 +194,15 @@
       "label": "THE DEBATE · OPENING",
       "headline": "Make your opening case",
       "focus": {
-        "x": 0.2,
-        "y": 0.6,
-        "w": 0.6,
-        "h": 0.32
+        "x": 0.235,
+        "y": 0.765,
+        "w": 0.53,
+        "h": 0.225
       },
       "callout": "Type your argument, then submit",
       "click": {
-        "x": 0.74,
-        "y": 0.88
+        "x": 0.727,
+        "y": 0.957
       },
       "voice": [
         "You speak first.",
@@ -220,10 +220,10 @@
       "label": "THE DEBATE · REBUTTAL",
       "headline": "Answer their strongest points",
       "focus": {
-        "x": 0.2,
-        "y": 0.06,
-        "w": 0.6,
-        "h": 0.14
+        "x": 0.235,
+        "y": 0.29,
+        "w": 0.345,
+        "h": 0.065
       },
       "callout": "The progress bar shows your current phase",
       "voice": [
@@ -242,15 +242,15 @@
       "label": "THE DEBATE · FINISH",
       "headline": "Finish, then ask for feedback",
       "focus": {
-        "x": 0.35,
-        "y": 0.7,
-        "w": 0.3,
-        "h": 0.14
+        "x": 0.435,
+        "y": 0.84,
+        "w": 0.13,
+        "h": 0.075
       },
       "callout": "Select Get Feedback",
       "click": {
         "x": 0.5,
-        "y": 0.77
+        "y": 0.878
       },
       "voice": [
         "When you finish, select Get Feedback."
@@ -266,9 +266,9 @@
       "label": "AI COACH · FEEDBACK",
       "headline": "See your scores and coaching",
       "focus": {
-        "x": 0.2,
-        "y": 0.2,
-        "w": 0.6,
+        "x": 0.235,
+        "y": 0.4,
+        "w": 0.53,
         "h": 0.55
       },
       "callout": "Strongest moment + one priority improvement",
@@ -287,10 +287,10 @@
       "label": "YOUR PROGRESS · MY DEBATES",
       "headline": "Every debate is saved",
       "focus": {
-        "x": 0.15,
-        "y": 0.12,
-        "w": 0.7,
-        "h": 0.3
+        "x": 0.195,
+        "y": 0.225,
+        "w": 0.61,
+        "h": 0.29
       },
       "callout": "Compare your scores from one debate to the next",
       "voice": [

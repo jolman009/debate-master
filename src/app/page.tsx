@@ -4,6 +4,7 @@ import { PersonaAvatar } from "@/components/debate/persona-avatar";
 import { FREE_DEBATE_LIMIT } from "@/lib/billing/tier";
 import { getAllPersonas } from "@/lib/debate/personas";
 import { isTwa } from "@/lib/platform/twa-server";
+import { OnboardingVideo } from "@/components/marketing/onboarding-video";
 
 const ROUNDS = [
   {
@@ -119,6 +120,24 @@ export default async function Home({
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="border-b border-stage-border bg-stage-surface">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-20 sm:px-8 sm:py-24 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:px-10">
+          <div className="max-w-md">
+            <p className="text-sm font-semibold uppercase text-stage-accent">
+              New here?
+            </p>
+            <h2 className="font-editorial mt-3 text-4xl font-semibold leading-tight text-stage-text">
+              Watch your first debate in two minutes.
+            </h2>
+            <p className="mt-5 text-base leading-6 text-stage-muted">
+              See how to pick a motion, choose an opponent, make your case,
+              and read your coaching.
+            </p>
+          </div>
+          <OnboardingVideo />
         </div>
       </section>
 

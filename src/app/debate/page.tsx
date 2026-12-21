@@ -3,6 +3,7 @@ import { createServerClient } from "@/lib/supabase/server";
 import { getPersonas } from "@/lib/debate/content";
 import { FALLBACK_PERSONA } from "@/lib/debate/personas";
 import { DebateCard, DebateSummary } from "@/components/debate/debate-card";
+import { OnboardingVideo } from "@/components/marketing/onboarding-video";
 import { ProgressSummary } from "@/components/debate/progress-summary";
 
 export const metadata = {
@@ -52,6 +53,7 @@ export default async function DebatesDashboard() {
           >
             Start your first debate
           </Link>
+          <OnboardingVideo className="mx-auto mt-10 max-w-2xl text-left" />
         </div>
       ) : (
         <>
